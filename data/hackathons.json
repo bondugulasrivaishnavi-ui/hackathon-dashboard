@@ -1,14 +1,5 @@
 [
   {
-    "name": "Social Media Marketing",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2023-02-27T00:00:00+05:30",
-    "end_date": "2023-03-03T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
     "name": "Hands on training on x ray diffractometer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -18,11 +9,290 @@
     "college": ""
   },
   {
+    "name": "Social Media Marketing",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2023-02-27T00:00:00+05:30",
+    "end_date": "2023-03-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
     "name": "Canva Designer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2024-11-01T00:00:00+05:30",
     "end_date": "2025-02-01T23:59:59+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Are You Interview-Ready? A Practical Guide to Cracking Tech Interviews",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T20:45:00+05:30",
+    "end_date": "2026-12-17T20:45:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "From Coding Practice to Job Offer: Mastering the Software Engineering Interview",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T20:47:00+05:30",
+    "end_date": "2026-12-17T20:47:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Crack Software Engineering Interviews: Your Roadmap to Landing Your Dream Tech Job",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T20:44:00+05:30",
+    "end_date": "2026-12-17T20:45:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Executive Assistant- CEO Office",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Playground Battle: The Maths Shooter Contest",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-06T19:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Lead Conversion Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Development Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-28T00:00:00+05:30",
+    "end_date": "2026-12-12T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Customer Support Executive",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Academic Counsellor",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Air to Action",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-02T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Data Analyst",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "B2B Telecalling & School Outreach Internship ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Bengaluru | 9th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-09T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Chennai | 10th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-10T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Lucknow | 9th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-09T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Pune | 11th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-11T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Software Development Engineer Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Hyderabad | 7th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-07T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Development Executive (BDE)",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-28T00:00:00+05:30",
+    "end_date": "2026-12-12T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Kolkata | 7th Dec,",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-07T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Student Mentor & Help Desk Internship ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Campus Ambassador",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-01T23:18:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Mumbai | 7th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-07T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Jaipur | 8th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-08T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "OfEd Campus Placement Free Mock Test 2026",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T23:04:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Delhi | 9th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-09T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "OpStakes 2026 - The Operations Management Magazine",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T13:30:09+05:30",
+    "end_date": "2026-12-07T23:59:07+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Coffee with SIBM | Edition 21 | Ahmedabad | 9th Dec",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T14:00:00+05:30",
+    "end_date": "2026-12-09T18:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "OfEd GATE CS & IT Free Mock Test 2026",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T23:37:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "OfEd TNPSC Group 4 Free Mock Test 2026",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-11-29T00:00:00+05:30",
+    "end_date": "2026-12-13T23:54:00+05:30",
     "location": "",
     "college": ""
   },
@@ -228,8 +498,8 @@
     "name": "Digital Marketing Internship",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-11T23:59:59+05:30",
+    "start_date": "2026-11-28T00:00:00+05:30",
+    "end_date": "2026-12-12T00:00:00+05:30",
     "location": "",
     "college": ""
   },
@@ -333,7 +603,7 @@
     "college": ""
   },
   {
-    "name": "Delegate Student Representative Internship",
+    "name": "Internship Delegate - Student Representative Internship",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-11-28T10:34:23+05:30",
@@ -450,29 +720,11 @@
     "college": ""
   },
   {
-    "name": "Business Development Executive (BDE)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
     "name": "Sales Development Representative",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-11-28T00:00:00+05:30",
     "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Business Development Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-04T23:56:00+05:30",
     "location": "",
     "college": ""
   },
@@ -1076,258 +1328,6 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-11-28T00:00:00+05:30",
     "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "DSA WAR",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2027-01-10T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Campus Captain Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "International Outbound Voice Process Executive",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Customer Support Executive",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Academic Counsellor (US Market)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2026-12-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Sales & Marketing Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T09:30:43+05:30",
-    "end_date": "2026-12-02T09:30:43+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Business Development & Outreach Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-11T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Loan Officer",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-11T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Craft N Code (Rajasthan)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-08-03T00:00:00+05:30",
-    "end_date": "2027-02-06T16:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "The Rolling Notes: Battle of Bands ",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-30T00:00:00+05:30",
-    "end_date": "2027-02-28T00:01:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Maps Analyst - Punjabi",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:50:12+05:30",
-    "end_date": "2026-12-28T00:50:12+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Data Analyst (Marathi Language Required)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:48:29+05:30",
-    "end_date": "2026-12-28T00:48:29+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Odia Speaking Map Evaluator",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:46:45+05:30",
-    "end_date": "2026-12-28T00:46:45+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Krevo TechFest - Biggest TechFest of Gorakhpur",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T12:00:00+05:30",
-    "end_date": "2026-12-25T23:59:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Dry Powder PE Simulation 2026",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-28T00:00:00+05:30",
-    "end_date": "2026-12-01T13:01:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Social Media & Video Content Creator Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-11T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Agency Growth Manager",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-11T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Ideastorm-Prelims (Delhi)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-26T00:00:00+05:30",
-    "end_date": "2026-12-04T21:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Business Analytica",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T23:00:31+05:30",
-    "end_date": "2026-11-28T21:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Craft N Code (Punjab)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2027-02-06T16:00:13+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Craft N Code (Bihar)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2027-02-06T16:00:17+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Imagica Build: AI Innovation & Product Building Challenge",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T18:31:00+05:30",
-    "end_date": "2026-12-31T18:29:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Craft N Code (Andhra Pradesh)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2027-02-06T16:00:53+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Craft N Code (Jharkhand)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2027-02-06T16:00:24+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Craft N Code (Madhya Pradesh)",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2027-02-06T16:00:45+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "The Corporate Cipher - An Investigative Corporate Mystery",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-03T23:59:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "From Writing Code to Making an Impact: What Does Industry-Ready Engineering Really Look Like?",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T21:15:00+05:30",
-    "end_date": "2026-12-06T21:15:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "The Engineer Beyond the Keyboard: Skills That Set Great Developers Apart",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-11-27T21:13:00+05:30",
-    "end_date": "2026-12-06T21:14:00+05:30",
     "location": "",
     "college": ""
   }

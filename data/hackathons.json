@@ -27,6 +27,15 @@
     "college": ""
   },
   {
+    "name": "Startup Conclave 2027",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-19T12:00:00+05:30",
+    "end_date": "2027-02-07T14:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
     "name": "JoyStix Winter Game Jam",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -1265,15 +1274,6 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-17T01:33:33+05:30",
     "end_date": "2026-12-25T01:33:33+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Lead Generation Executive",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-17T00:00:00+05:30",
-    "end_date": "2026-12-31T00:00:00+05:30",
     "location": "",
     "college": ""
   }

@@ -1,5 +1,14 @@
 [
   {
+    "name": "Canva Designer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2024-11-01T00:00:00+05:30",
+    "end_date": "2025-02-01T23:59:59+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
     "name": "Social Media Marketing",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -18,11 +27,74 @@
     "college": ""
   },
   {
-    "name": "Canva Designer",
+    "name": "Hridayam Pulse: AI x Healthcare Case Competition",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2024-11-01T00:00:00+05:30",
-    "end_date": "2025-02-01T23:59:59+05:30",
+    "start_date": "2026-12-20T00:00:00+05:30",
+    "end_date": "2027-01-05T14:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Innovation Mela 2027",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-20T00:00:00+05:30",
+    "end_date": "2027-01-10T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Travel Operations Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-20T00:00:00+05:30",
+    "end_date": "2027-01-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Meta Advertising Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-20T00:00:00+05:30",
+    "end_date": "2027-01-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Data Science Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-21T00:00:00+05:30",
+    "end_date": "2027-01-04T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Evolvers Hyderabad Season 2",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-12T00:00:00+05:30",
+    "end_date": "2027-01-26T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Sales Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-21T00:00:00+05:30",
+    "end_date": "2027-01-04T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "आRAMBH",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-21T17:00:00+05:30",
+    "end_date": "2027-01-29T00:00:00+05:30",
     "location": "",
     "college": ""
   },
@@ -1234,78 +1306,6 @@
   },
   {
     "name": "Decode’27: The Analytics Case Challenge",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-02T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": " ProdStrat: Product Management Case Competition – Wazir",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-02T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "FinFUSION - The Finance Challenge | GLIM Chennai x IIT Madras",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-20T00:00:00+05:30",
-    "end_date": "2027-01-24T16:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Front End Developer Internshipship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-02T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Marketing Ace – Marque",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-02T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-02T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Blue Ocean Business Model Case Competition",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-02T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "FinSight: Sharpen Your Financial Insight - 15",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-20T09:00:28+05:30",
-    "end_date": "2026-12-21T23:59:28+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "HR & Talent Acquisition Internship",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-19T00:00:00+05:30",

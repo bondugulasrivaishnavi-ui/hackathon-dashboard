@@ -1,5 +1,14 @@
 [
   {
+    "name": "Social Media Marketing",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2023-02-27T00:00:00+05:30",
+    "end_date": "2023-03-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
     "name": "Canva Designer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -18,11 +27,74 @@
     "college": ""
   },
   {
-    "name": "Social Media Marketing",
+    "name": "Education Counselor",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2023-02-27T00:00:00+05:30",
-    "end_date": "2023-03-03T00:00:00+05:30",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-07T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "CineSynth (🎬 AI Wizarding Film Challenge)",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-25T00:00:00+05:30",
+    "end_date": "2027-01-10T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Collection Officer Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-07T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "CTF – Capture The Flag",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-10T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Corporate Liaisoning Head",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-07T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "QA Lead Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-07T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "CodeOrCope Hackathon",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-30T10:00:05+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "BPO Telecaller Executive",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-07T00:00:00+05:30",
     "location": "",
     "college": ""
   },
@@ -765,7 +837,7 @@
     "college": ""
   },
   {
-    "name": "VibeX 2.0 – GDG on Campus Paavai Engineering College",
+    "name": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-25T00:00:00+05:30",
@@ -1003,7 +1075,7 @@
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-01-07T00:00:00+05:30",
+    "end_date": "2026-12-24T13:03:59+05:30",
     "location": "",
     "college": ""
   },
@@ -1175,69 +1247,6 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-19T00:00:00+05:30",
     "end_date": "2027-01-25T10:53:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Telescope Pointing Competition",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-01-24T23:59:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "CUREX 2k27:  36-Hour National-Level Online Hackathon 2027",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-02-25T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Data Analyst Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-01-07T23:59:59+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Frontend Debugging Quiz: Find the Cause of 3 UI Bugs",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-01-31T23:59:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Create Your Way In: 48-Hour Creative Challenge ",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T11:30:00+05:30",
-    "end_date": "2026-12-27T09:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Data Mapping Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-01-07T23:59:59+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Growth & GTM Internship",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-24T00:00:00+05:30",
-    "end_date": "2027-01-07T00:00:00+05:30",
     "location": "",
     "college": ""
   }

@@ -1,5 +1,14 @@
 [
   {
+    "name": "Social Media Marketing",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2023-02-27T00:00:00+05:30",
+    "end_date": "2023-03-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
     "name": "Canva Designer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -18,11 +27,407 @@
     "college": ""
   },
   {
-    "name": "Social Media Marketing",
+    "name": "HR Internship",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2023-02-27T00:00:00+05:30",
-    "end_date": "2023-03-03T00:00:00+05:30",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Admission Counsellor ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Marketing and Communications Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "STOCHASTIC -  Astronomy Coding Challenge",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "SCHWARZE GLOCKE – Theoretical & Scientific Discourse",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "STARRY VINCENT – Cosmic Art & Simulation Challenge",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-02-04T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "AI Builder Readiness Quiz: Principles of AI Before Building an AI Product",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-31T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Development Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Community Manager Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Sales Executive",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Marketing & Social Media Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Customer Service Representative ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Product Manager",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Training & Placement Coordinator",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-01T23:50:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Development Executive – EdTech",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Digital Marketing Executive",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Marketing Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Graphic Designer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Campus Ambassador Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Software Developer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Accountant ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "HR Recruiter",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "AWT Pitch & Build 2027: Free Online Startup Pitch Competition",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-15T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Web Developer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Chanakyaneeti 9.0",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-24T00:00:00+05:30",
+    "end_date": "2027-01-11T20:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Case Samadhan",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-10T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "ICES Paper Presentation | IIT Bombay",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-17T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Insight Out - Equity Valuation Challenge",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-29T00:00:59+05:30",
+    "end_date": "2027-01-31T09:35:26+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Impetus - Risk Analysis Competition",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-29T00:00:03+05:30",
+    "end_date": "2027-01-28T20:50:23+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Direct Sales Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Arthashastra 8.0",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T16:12:09+05:30",
+    "end_date": "2026-01-16T17:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Sales &Marketing Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Call for Articles: Arbitrage January",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T18:00:25+05:30",
+    "end_date": "2027-01-29T23:59:25+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Student Career Development Program",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-06T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Pawn Shop Auctions",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-14T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Escape Room: The Boardroom Battle",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-14T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "The Pulse of the Nation",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-14T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Call for Exhibitors & Tech Showcases | Pragyan '27, NIT Trichy",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-13T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Unlock Your Data Analyst Career: Discover the Right Roadmap with Our FREE Demo!",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-04T06:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Data Analyst with AI – FREE Live Webinar | Quality Thought | 4th January 2027",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-04T10:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Learn & Master Your Skills with Ai Coding and Automation Technologies",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-28T00:00:00+05:30",
+    "end_date": "2027-01-27T10:03:27+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "AndroForge '27",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-22T00:00:00+05:30",
+    "end_date": "2027-01-09T01:28:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Conclave: The Economics Debate Competition ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-09T16:30:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Case Competition ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-09T16:30:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Campus Nation – National AI & Tech Quiz 2027",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T12:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
     "location": "",
     "college": ""
   },
@@ -84,8 +489,8 @@
     "name": "Pmis Thdc",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-13T23:59:59+05:30",
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-07T23:59:59+05:30",
     "location": "Dehradun, Uttarakhand",
     "college": ""
   },
@@ -189,21 +594,21 @@
     "college": ""
   },
   {
-    "name": "So Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T00:00:00+05:30",
-    "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Thiruvarur, Tamil Nadu",
-    "college": ""
-  },
-  {
     "name": "Internship",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T00:00:00+05:30",
     "end_date": "2027-01-29T23:59:59+05:30",
     "location": "Mumbai, Maharashtra",
+    "college": ""
+  },
+  {
+    "name": "So Intern",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-14T23:59:59+05:30",
+    "location": "Thiruvarur, Tamil Nadu",
     "college": ""
   },
   {
@@ -252,15 +657,6 @@
     "college": ""
   },
   {
-    "name": "Production",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T17:03:00+05:30",
-    "end_date": "2026-12-30T18:30:00+05:30",
-    "location": "Sirmaur, Himachal Pradesh",
-    "college": ""
-  },
-  {
     "name": "3-Day Experiential Learning",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -294,222 +690,6 @@
     "start_date": "2026-12-16T00:00:00+05:30",
     "end_date": "2026-12-31T23:59:59+05:30",
     "location": "Khordha, Odisha",
-    "college": ""
-  },
-  {
-    "name": "Inspection And Packaging Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-16T00:00:00+05:30",
-    "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Solan, Himachal Pradesh",
-    "college": ""
-  },
-  {
-    "name": "Hotelier Training",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-16T00:00:00+05:30",
-    "end_date": "2026-12-31T23:59:59+05:30",
-    "location": "Pune, Maharashtra",
-    "college": ""
-  },
-  {
-    "name": "Intern Onshore Operations And Maintenance",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-19T00:00:00+05:30",
-    "end_date": "2027-01-09T23:59:59+05:30",
-    "location": "Ahmedabad, Gujarat",
-    "college": ""
-  },
-  {
-    "name": "Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-21T00:00:00+05:30",
-    "end_date": "2027-01-20T23:59:59+05:30",
-    "location": "Mahabubnagar, Telangana",
-    "college": ""
-  },
-  {
-    "name": "Cma Intership",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-21T00:00:00+05:30",
-    "end_date": "2027-01-20T23:59:59+05:30",
-    "location": "Nashik, Maharashtra",
-    "college": ""
-  },
-  {
-    "name": "Junior Intern Process Plant",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-13T23:59:59+05:30",
-    "location": "Surat, Gujarat",
-    "college": ""
-  },
-  {
-    "name": "Mechanical Cap",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-22T23:59:59+05:30",
-    "location": "Ahmedabad, Gujarat",
-    "college": ""
-  },
-  {
-    "name": "R And Ac Operation And Maintenance Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-11T23:59:59+05:30",
-    "location": "Bengaluru Urban, Karnataka",
-    "college": ""
-  },
-  {
-    "name": "Civil Operations Supervising Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-07T23:59:59+05:30",
-    "location": "Y.s.r., Andhra Pradesh",
-    "college": ""
-  },
-  {
-    "name": "Computer And It Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-11T23:59:59+05:30",
-    "location": "Bengaluru Urban, Karnataka",
-    "college": ""
-  },
-  {
-    "name": "Diploma Engineering Intern Civil",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-07T23:59:59+05:30",
-    "location": "Medchal Malkajgiri, Telangana",
-    "college": ""
-  },
-  {
-    "name": "Content Writer And Editor",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-07T23:59:59+05:30",
-    "location": "Ahmedabad, Gujarat",
-    "college": ""
-  },
-  {
-    "name": "Hospital Administration Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-07T23:59:59+05:30",
-    "location": "East Singhbum, Jharkhand",
-    "college": ""
-  },
-  {
-    "name": "Supply Chain Management Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-01-11T23:59:59+05:30",
-    "location": "Bengaluru Urban, Karnataka",
-    "college": ""
-  },
-  {
-    "name": "Export And Import",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-28T23:59:59+05:30",
-    "location": "Mumbai Suburban, Maharashtra",
-    "college": ""
-  },
-  {
-    "name": "Sales Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-13T23:59:59+05:30",
-    "location": "Mumbai Suburban, Maharashtra",
-    "college": ""
-  },
-  {
-    "name": "Relationship Manager",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-13T23:59:59+05:30",
-    "location": "Coimbatore, Tamil Nadu",
-    "college": ""
-  },
-  {
-    "name": "General Assembly",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-20T23:59:59+05:30",
-    "location": "Thiruvallur, Tamil Nadu",
-    "college": ""
-  },
-  {
-    "name": "Pmis",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-13T23:59:59+05:30",
-    "location": "Tehri Garhwal, Uttarakhand",
-    "college": ""
-  },
-  {
-    "name": "Production Shop Floors",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-29T00:00:00+05:30",
-    "end_date": "2027-01-20T23:59:59+05:30",
-    "location": "Thiruvallur, Tamil Nadu",
-    "college": ""
-  },
-  {
-    "name": "Indirect Taxation Assistant",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T00:00:00+05:30",
-    "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Kamrup Metro, Assam",
-    "college": ""
-  },
-  {
-    "name": "Intern Retail",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T00:00:00+05:30",
-    "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Indore, Madhya Pradesh",
-    "college": ""
-  },
-  {
-    "name": "Hr Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T00:00:00+05:30",
-    "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Nashik, Maharashtra",
-    "college": ""
-  },
-  {
-    "name": "Diploma Intern Information Technology",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T00:00:00+05:30",
-    "end_date": "2027-01-20T23:59:59+05:30",
-    "location": "South Andamans, Andaman And Nicobar Islands",
     "college": ""
   }
 ]

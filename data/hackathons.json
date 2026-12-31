@@ -9,15 +9,6 @@
     "college": ""
   },
   {
-    "name": "Social Media Marketing",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2023-02-27T00:00:00+05:30",
-    "end_date": "2023-03-03T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
     "name": "Canva Designer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -27,11 +18,20 @@
     "college": ""
   },
   {
+    "name": "Social Media Marketing",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2023-02-27T00:00:00+05:30",
+    "end_date": "2023-03-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
     "name": "Robo Drive",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-31T00:00:00+05:30",
+    "end_date": "2027-02-12T23:59:00+05:30",
     "location": "",
     "college": ""
   },
@@ -189,7 +189,7 @@
     "college": ""
   },
   {
-    "name": "Fitter",
+    "name": "Plumber",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
@@ -198,7 +198,7 @@
     "college": ""
   },
   {
-    "name": "Plumber",
+    "name": "Fitter",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
@@ -216,12 +216,12 @@
     "college": ""
   },
   {
-    "name": "Computer Operation And Programming Assistant",
+    "name": "Tool Room Operator",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T00:00:00+05:30",
     "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Korba, Chhattisgarh",
+    "location": "Krishnagiri, Tamil Nadu",
     "college": ""
   },
   {
@@ -234,12 +234,12 @@
     "college": ""
   },
   {
-    "name": "Tool Room Operator",
+    "name": "Computer Operation And Programming Assistant",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T00:00:00+05:30",
     "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Krishnagiri, Tamil Nadu",
+    "location": "Korba, Chhattisgarh",
     "college": ""
   },
   {
@@ -311,7 +311,7 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
     "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Howrah, West Bengal",
+    "location": "Nagpur, Maharashtra",
     "college": ""
   },
   {
@@ -351,21 +351,21 @@
     "college": ""
   },
   {
-    "name": "Manufacturing Or Quality Support Intern",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Sitapur, Uttar Pradesh",
-    "college": ""
-  },
-  {
     "name": "Fresher Batch",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
     "end_date": "2027-01-15T23:59:59+05:30",
     "location": "Lucknow, Uttar Pradesh",
+    "college": ""
+  },
+  {
+    "name": "Manufacturing Or Quality Support Intern",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-15T23:59:59+05:30",
+    "location": "Sitapur, Uttar Pradesh",
     "college": ""
   },
   {
@@ -441,6 +441,15 @@
     "college": ""
   },
   {
+    "name": "Pump Operator",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-30T23:59:59+05:30",
+    "location": "Jajapur, Odisha",
+    "college": ""
+  },
+  {
     "name": "Assistant Hub Operations",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -495,15 +504,6 @@
     "college": ""
   },
   {
-    "name": "Assistant Accounts",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-29T23:59:59+05:30",
-    "location": "Pathankot, Punjab",
-    "college": ""
-  },
-  {
     "name": "Internship Trainee",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -513,12 +513,21 @@
     "college": ""
   },
   {
-    "name": "Junior Radio Technician",
+    "name": "Assistant Accounts",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T09:48:00+05:30",
-    "end_date": "2027-01-01T09:48:00+05:30",
-    "location": "Imphal East, Manipur",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-29T23:59:59+05:30",
+    "location": "Pathankot, Punjab",
+    "college": ""
+  },
+  {
+    "name": "Audit Assistant Account Assistant",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-15T23:59:59+05:30",
+    "location": "Thane, Maharashtra",
     "college": ""
   },
   {
@@ -528,6 +537,15 @@
     "start_date": "2026-12-31T11:36:00+05:30",
     "end_date": "2027-01-01T23:36:00+05:30",
     "location": "Dehradun, Uttarakhand",
+    "college": ""
+  },
+  {
+    "name": "Junior Radio Technician",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T09:48:00+05:30",
+    "end_date": "2027-01-01T09:48:00+05:30",
+    "location": "Imphal East, Manipur",
     "college": ""
   }
 ]

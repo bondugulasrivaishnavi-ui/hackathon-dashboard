@@ -1,14 +1,5 @@
 [
   {
-    "name": "Hands on training on x ray diffractometer",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2024-08-27T00:00:00+05:30",
-    "end_date": "2024-09-12T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
     "name": "Canva Designer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -23,6 +14,96 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2023-02-27T00:00:00+05:30",
     "end_date": "2023-03-03T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Hands on training on x ray diffractometer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2024-08-27T00:00:00+05:30",
+    "end_date": "2024-09-12T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Call for Articles - TJEF Volume 12, Issue 1",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-31T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Development Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "InnovateNSUT'27",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T20:00:28+05:30",
+    "end_date": "2027-01-24T15:00:29+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "The Big Brand Theory",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-02-15T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Quiz Quest",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-02-03T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Bulls and Bears",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-02-11T23:59:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Content Creation Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "QuillCTF January 2027",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-28T23:59:00+05:30",
     "location": "",
     "college": ""
   },
@@ -216,6 +297,15 @@
     "college": ""
   },
   {
+    "name": "Computer Operation And Programming Assistant",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-30T00:00:00+05:30",
+    "end_date": "2027-01-14T23:59:59+05:30",
+    "location": "Korba, Chhattisgarh",
+    "college": ""
+  },
+  {
     "name": "Tool Room Operator",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
@@ -226,15 +316,6 @@
   },
   {
     "name": "Nurse",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-30T00:00:00+05:30",
-    "end_date": "2027-01-14T23:59:59+05:30",
-    "location": "Korba, Chhattisgarh",
-    "college": ""
-  },
-  {
-    "name": "Computer Operation And Programming Assistant",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T00:00:00+05:30",
@@ -270,21 +351,21 @@
     "college": ""
   },
   {
-    "name": "Mining",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-30T23:59:59+05:30",
-    "location": "Jajapur, Odisha",
-    "college": ""
-  },
-  {
     "name": "Hotelier In Training",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T13:38:00+05:30",
     "end_date": "2027-01-02T13:38:00+05:30",
     "location": "Hyderabad, Telangana",
+    "college": ""
+  },
+  {
+    "name": "Mining",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-30T23:59:59+05:30",
+    "location": "Jajapur, Odisha",
     "college": ""
   },
   {
@@ -311,7 +392,7 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
     "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Nagpur, Maharashtra",
+    "location": "Kollam, Kerala",
     "college": ""
   },
   {
@@ -351,21 +432,21 @@
     "college": ""
   },
   {
-    "name": "Fresher Batch",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Lucknow, Uttar Pradesh",
-    "college": ""
-  },
-  {
     "name": "Manufacturing Or Quality Support Intern",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
     "end_date": "2027-01-15T23:59:59+05:30",
     "location": "Sitapur, Uttar Pradesh",
+    "college": ""
+  },
+  {
+    "name": "Fresher Batch",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2026-12-31T00:00:00+05:30",
+    "end_date": "2027-01-15T23:59:59+05:30",
+    "location": "Lucknow, Uttar Pradesh",
     "college": ""
   },
   {
@@ -432,7 +513,7 @@
     "college": ""
   },
   {
-    "name": "Civil",
+    "name": "Pump Operator",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
@@ -441,7 +522,7 @@
     "college": ""
   },
   {
-    "name": "Pump Operator",
+    "name": "Civil",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
@@ -477,75 +558,12 @@
     "college": ""
   },
   {
-    "name": "Dominos Restaurant Operations Intern Evening Shift Eei",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T11:33:00+05:30",
-    "end_date": "2027-01-01T23:34:00+05:30",
-    "location": "Kolkata, West Bengal",
-    "college": ""
-  },
-  {
     "name": "Dominos Restaurant Operations Intern Evening Shift Eeq",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T11:37:00+05:30",
     "end_date": "2027-01-01T23:37:00+05:30",
     "location": "Gautam Buddha Nagar, Uttar Pradesh",
-    "college": ""
-  },
-  {
-    "name": "Sales Internship Slap",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Coimbatore, Tamil Nadu",
-    "college": ""
-  },
-  {
-    "name": "Internship Trainee",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T09:09:00+05:30",
-    "end_date": "2026-12-31T17:30:00+05:30",
-    "location": "Kanniyakumari, Tamil Nadu",
-    "college": ""
-  },
-  {
-    "name": "Assistant Accounts",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-29T23:59:59+05:30",
-    "location": "Pathankot, Punjab",
-    "college": ""
-  },
-  {
-    "name": "Audit Assistant Account Assistant",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T00:00:00+05:30",
-    "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Thane, Maharashtra",
-    "college": ""
-  },
-  {
-    "name": "Dominos Restaurant Operations Intern Evening Shift Eem",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T11:36:00+05:30",
-    "end_date": "2027-01-01T23:36:00+05:30",
-    "location": "Dehradun, Uttarakhand",
-    "college": ""
-  },
-  {
-    "name": "Junior Radio Technician",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2026-12-31T09:48:00+05:30",
-    "end_date": "2027-01-01T09:48:00+05:30",
-    "location": "Imphal East, Manipur",
     "college": ""
   }
 ]

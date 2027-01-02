@@ -1,10 +1,10 @@
 [
   {
-    "name": "Hands on training on x ray diffractometer",
+    "name": "Canva Designer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2024-08-27T00:00:00+05:30",
-    "end_date": "2024-09-12T00:00:00+05:30",
+    "start_date": "2024-11-01T00:00:00+05:30",
+    "end_date": "2025-02-01T23:59:59+05:30",
     "location": "",
     "college": ""
   },
@@ -18,11 +18,218 @@
     "college": ""
   },
   {
-    "name": "Canva Designer",
+    "name": "Hands on training on x ray diffractometer",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
-    "start_date": "2024-11-01T00:00:00+05:30",
-    "end_date": "2025-02-01T23:59:59+05:30",
+    "start_date": "2024-08-27T00:00:00+05:30",
+    "end_date": "2024-09-12T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Graphic Design & Video Editing Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "AI Engineering Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-02T00:00:00+05:30",
+    "end_date": "2027-01-16T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Business Development Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Field Sales Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Software Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Digital Content Creation Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Social Media Management Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Data Analyst ",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-02T00:00:00+05:30",
+    "end_date": "2027-01-16T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "QA & Testing Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-02T00:00:00+05:30",
+    "end_date": "2027-01-16T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Full Stack Developer Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Content Marketing Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-02T00:00:00+05:30",
+    "end_date": "2027-01-16T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Video Editor",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Trainee - Full Stack .Net Developer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Campus Ambassador - Perspective Richter 10, 2027",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-12T23:56:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Game Tester Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "HR Recruiter",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Area Sales Manager (B2B)",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Creative Voiceover Artist",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Full Stack Mobile Developer Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-02T00:00:00+05:30",
+    "end_date": "2027-01-16T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Mechanical Engineering Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Data Science Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Data Analyst Internship",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-02-01T00:00:00+05:30",
+    "location": "",
+    "college": ""
+  },
+  {
+    "name": "Implementation Engineer",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-15T00:00:00+05:30",
     "location": "",
     "college": ""
   },
@@ -64,15 +271,6 @@
   },
   {
     "name": "Customer Service Executive",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2027-01-01T00:00:00+05:30",
-    "end_date": "2027-01-15T00:00:00+05:30",
-    "location": "",
-    "college": ""
-  },
-  {
-    "name": "Video Editor",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2027-01-01T00:00:00+05:30",
@@ -351,7 +549,7 @@
     "college": ""
   },
   {
-    "name": "Mechanical",
+    "name": "Mining",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T00:00:00+05:30",
@@ -360,7 +558,7 @@
     "college": ""
   },
   {
-    "name": "Mining",
+    "name": "Mechanical",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-30T00:00:00+05:30",
@@ -446,7 +644,7 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2026-12-31T00:00:00+05:30",
     "end_date": "2027-01-15T23:59:59+05:30",
-    "location": "Kurnool, Andhra Pradesh",
+    "location": "Hanumakonda, Telangana",
     "college": ""
   },
   {
@@ -456,15 +654,6 @@
     "start_date": "2026-12-31T17:18:00+05:30",
     "end_date": "2027-01-01T17:18:00+05:30",
     "location": "Chennai, Tamil Nadu",
-    "college": ""
-  },
-  {
-    "name": "Retail Bank Sales Executive Al",
-    "source": "Unstop",
-    "source_url": "https://unstop.com/undefined",
-    "start_date": "2027-01-01T00:00:00+05:30",
-    "end_date": "2027-01-17T23:59:59+05:30",
-    "location": "Kachchh, Gujarat",
     "college": ""
   },
   {
@@ -486,12 +675,21 @@
     "college": ""
   },
   {
+    "name": "Retail Bank Sales Executive Al",
+    "source": "Unstop",
+    "source_url": "https://unstop.com/undefined",
+    "start_date": "2027-01-01T00:00:00+05:30",
+    "end_date": "2027-01-17T23:59:59+05:30",
+    "location": "Pathanamthitta, Kerala",
+    "college": ""
+  },
+  {
     "name": "Retail Bank Sales Executive Pl",
     "source": "Unstop",
     "source_url": "https://unstop.com/undefined",
     "start_date": "2027-01-01T00:00:00+05:30",
     "end_date": "2027-01-17T23:59:59+05:30",
-    "location": "Kottayam, Kerala",
+    "location": "Palakkad, Kerala",
     "college": ""
   },
   {
@@ -509,7 +707,7 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2027-01-01T00:00:00+05:30",
     "end_date": "2027-01-17T23:59:59+05:30",
-    "location": "Thiruvananthapuram, Kerala",
+    "location": "Karnal, Haryana",
     "college": ""
   },
   {
@@ -518,7 +716,7 @@
     "source_url": "https://unstop.com/undefined",
     "start_date": "2027-01-01T00:00:00+05:30",
     "end_date": "2027-01-17T23:59:59+05:30",
-    "location": "Thiruvananthapuram, Kerala",
+    "location": "Palakkad, Kerala",
     "college": ""
   }
 ]
